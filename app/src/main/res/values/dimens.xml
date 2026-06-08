@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="title_text_size">28sp</dimen>
+    <dimen name="subtitle_text_size">16sp</dimen>
+    <dimen name="wheel_max_size">320dp</dimen>
+    <dimen name="spin_button_height">68dp</dimen>
+    <dimen name="spin_button_text_size">22sp</dimen>
+    <dimen name="task_title_size">22sp</dimen>
+    <dimen name="task_desc_size">16sp</dimen>
+</resources>

@@ -1,0 +1,4 @@
+## Скопируйте этот файл как local.properties и укажите путь к Android SDK.
+## Android Studio создаёт local.properties автоматически при открытии проекта.
+
+sdk.dir=C\:/Users/USERNAME/AppData/Local/Android/Sdk

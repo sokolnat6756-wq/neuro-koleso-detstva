@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">НейроКолесо Детства</string>
+    <string name="app_title">🌈 НейроКолесо Детства</string>
+    <string name="app_subtitle">Каждый день — новое приключение!</string>
+    <string name="spin_button">🎡 Крутить колесо</string>
+    <string name="wheel_pointer">Указатель колеса</string>
+    <string name="task_done">✅ Выполнено!</string>
+    <string name="task_done_confirmed">🌟 Молодец!</string>
+    <string name="achievements_title">🏆 Достижения</string>
+    <string name="achievements_subtitle">Твои приключения в цифрах</string>
+    <string name="stat_completed">Выполнено заданий</string>
+    <string name="stat_spins">Запусков колеса</string>
+    <string name="stat_favorite">Любимая категория</string>
+    <string name="no_favorite_yet">Пока нет — покрути колесо!</string>
+    <string name="about_title">ℹ️ О приложении</string>
+    <string name="about_description">«Каждый день — новое приключение!»</string>
+    <string name="about_author_label">Автор</string>
+    <string name="about_author">Камалова Наталья</string>
+    <string name="about_ai_credit">Создано с помощью искусственного интеллекта</string>
+    <string name="about_footer">Автор: Камалова Наталья · Создано с помощью ИИ</string>
+    <string name="about_tasks_count">100 заданий в 8 категориях</string>
+    <string name="startup_error">Ошибка запуска: %1$s</string>
+</resources>
